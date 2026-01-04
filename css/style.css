@@ -1,0 +1,65 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif!important;
+}
+
+.act-rule-link {
+    text-decoration: wavy underline!important;
+    color: #222222!important;
+}
+
+#help-bar {
+    height:25px;
+}
+
+.navitem {
+    margin-right: 15px;
+    border-radius: 10px;
+    padding: 5px 10px;
+    transition: background-color 0.4s!important;
+}
+.navitem:hover {
+    background-color: #007bff!important;
+}
+
+.carousel-css{
+    margin: 30px;
+    border-radius: 20px;
+    width: 97%!important;
+}
+
+#welcome {
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.report-box, .service-box {
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    transition: background-color 0.4s!important;
+}
+.report-box:hover {
+    background-color: #f1aeb5!important;
+}
+.service-box:hover {
+    background-color: #ffc107!important;
+}
+
+.about-box {
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    transition: background-color 0.4s!important;
+}
+
+.about-box:hover {
+    background-color: #a3cfbb!important;
+}
+
+.faq-head {
+    border: none!important;
+    transition: background-color 0.4s!important;
+}
+.faq-head:hover {
+    background-color: #0dcaf0!important;
+}
